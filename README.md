@@ -1,6 +1,6 @@
 # Video Gallery
 
-A static, adults-only gallery of 30 video clips. Open `index.html` or deploy this folder as a static site. Every card supports video preview and MP4 download. Saved prompts can be viewed and copied both on the card and in the video modal.
+A static, adults-only gallery of 30 video clips. Open `index.html` or deploy this folder as a static site. Every card supports video preview and MP4 download. Saved prompts are expanded by default under each card. The prominent Xem prompt button opens the prompt view directly; the modal switches between Video and Prompt views, with copying available in the prompt view.
 
 Twenty-eight clips have saved prompt text: twelve original prompt mappings and sixteen matches by opening scene from the owner-supplied batch catalog. Two batch clips need confirmation. A scene match does not establish which exact prompt was used for the historical generation request.
 
