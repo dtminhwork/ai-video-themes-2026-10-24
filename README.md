@@ -1,34 +1,30 @@
-# Sexy 18+ Video Gallery
+# Video Gallery
 
-A static, adults-only gallery of video clips. Open `index.html` or deploy this folder as a static site. The gallery shows 30 clips: twelve with original prompts and 18 with metadata awaiting their original prompts. Each clip can be previewed and downloaded directly.
+A static, adults-only gallery of 30 video clips. Open `index.html` or deploy this folder as a static site. Every card supports video preview and MP4 download. Saved prompts can be viewed and copied both on the card and in the video modal.
 
-**New prompts (10 Dec 2026):** See `prompts/new-sexy-prompts-2026-12-10.md` for the detailed 5-second prompts matching the latest 5 generated clips.
+Twenty-eight clips have saved prompt text: twelve original prompt mappings and sixteen matches by opening scene from the owner-supplied batch catalog. Two batch clips need confirmation. A scene match does not establish which exact prompt was used for the historical generation request.
 
-Each video card has a prompt section, also shown in the video preview, with a copy button and source link. Eight earlier clips are matched to original prompts by exact MP4 filename or verified byte-identical rename; four additional clips are matched to owner-supplied prompts by their opening frames. The 18 clips from 11 Dec 2026 are matched to the batch metadata by exact filename; the source file does not include their full prompts, so the gallery marks those prompts as missing. The separate MILF series references different filenames and is not assigned to them.
+## Prompt sources
 
-Git history checked on 11 Dec 2026: all 25 commits reachable from main and the first-frames-2026-10-26 tag, including deleted prompt files, historical gallery markup, and ZIP contents. [prompts-sexy.md](prompts-sexy.md) was restored unchanged from commit 49538e3 (25 Oct 2026); it was deleted in commit 34b7ec7 (27 Oct 2026). Its filename mappings recover prompts for Sexy Clip 01, 03, and 04. No matching video prompt was found for Sexy Clip 02, 05, 06, or 07; those four clips have been removed from the gallery.
+- [Batch catalog and corrected mappings](prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md): all 27 owner-supplied prompt texts, original image URLs, 18 local video/source-image mappings, and task IDs.
+- [Four additional clips](prompts/new-clips-2026-12-11.md): prompt 1 → Seedance `1nm4q8`, prompt 2 → Seedance `vwwnvg`, prompt 3 → Hunyuan `a3b14w`, prompt 4 → `milf1.mp4` (originally Hunyuan `0apgrg`).
+- [Earlier five clips](prompts/new-sexy-prompts-2026-12-10.md).
+- [Three recovered original prompts](prompts-sexy.md), preserved from commit `49538e3`.
+- The separate [MILF series](prompts/milf-series-2026-10-27.md) references other filenames and is not assigned to these videos.
 
+## Categories and batch correction
 
-## Batch added 11 Dec 2026
+Categories follow supplied labels attached to matching scenes, not the legacy video filenames. Each category has its own navigation link, carousel, and scroll controls.
 
-- Source metadata: [batch filenames and task IDs](prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md), fetched from main at `7e06c0e51ee5c18e223894b39684ef6d0d90cc48`.
-- All 18 listed MP4 files are present locally. Categories use explicit labels in filenames or original prompts, regardless of upload date. The gallery contains MILF (3), Asian (7), Hentai (5), Lesbian (5), Blonde (1), Latina (1), Chưa phân loại (8).
-- Model: `bytedance/seedance-1.5-pro-spicy/image-to-video`; 720p, 5 seconds, 9:16, audio enabled.
-- Credit ran out after video 18; videos 19–27 were not generated.
-- Detailed original prompts are absent from the repository; the source refers to an earlier conversation. Add those exact prompts when provided.
+Current counts: MILF (3), Asian (7), Hentai (4), Lesbian (2), Blonde (2), Latina (1), Creampie (3), Chưa phân loại (8).
 
-Category navigation links jump to each section. Each section has its own carousel and scroll controls; existing video/prompt mappings are preserved.
+The original batch table has mismatched image/prompt pairs, and several MP4 filenames describe unrelated scenes. All eighteen batch opening frames were compared with the supplied image URLs. Sixteen prompt texts were matched by scene; `14_lesbian_sofa.mp4` and `15_lesbian_oral.mp4` remain unresolved. The detailed mapping table records source-image row, prompt-text row, category, filename, and task ID separately. Filenames remain unchanged to preserve existing URLs.
 
-Category corrections:
-- Both earlier clips explicitly described as Asian in their original prompts are included in Asian.
-- `03_classy_doggystyle.mp4` is unclassified: its source labels it “Quý cô”, without an explicit MILF category.
-- Four earlier clips lack an explicit category in the available source. They remain unclassified pending owner confirmation; upload date does not determine category.
+Only source-image rows 1–18 have local batch videos. Some of them match prompt texts 24, 25, or 27, so the original “prompts 19–27 not generated” note must not be used to infer whether those prompt texts appear in existing videos.
 
-## Additional clips added 11 Dec 2026
+## Preserved filename changes
 
-Four new MP4 files are listed in [new clip metadata and the supplied prompts](prompts/new-clips-2026-12-11.md). All four owner-supplied prompts are attached to their matching clips, verified against their opening frames: prompt 1 → Seedance `1nm4q8`, prompt 2 → Seedance `vwwnvg`, prompt 3 → Hunyuan `a3b14w`, prompt 4 → `milf1.mp4` (originally Hunyuan `0apgrg`).
-
-Filename changes are verified by matching complete file hashes, preserving existing prompts:
+These owner-supplied renames were verified by complete file hashes, preserving existing prompts:
 
 | Previous filename | Current filename |
 |---|---|
@@ -36,4 +32,4 @@ Filename changes are verified by matching complete file hashes, preserving exist
 | minimax-h3-c1597g-1.mp4 | blonde1.mp4 |
 | minimax-h3-max-rf6ekc-1.mp4 | latina1.mp4 |
 
-New category labels follow filenames supplied by the owner, including Blonde and Latina. Files without an explicit category retain the unclassified label.
+Four older MP4 files without a recovered original prompt remain outside the gallery, as before. Files without a confirmed category remain in Chưa phân loại.
