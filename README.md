@@ -1,6 +1,6 @@
 # Video Gallery
 
-A static, adults-only gallery of 30 video clips. Open `index.html` or deploy this folder as a static site. Every card supports video preview and MP4 download. Saved prompts are expanded by default under each card. The prominent Xem prompt button opens the prompt view directly; the modal switches between Video and Prompt views, with copying available in the prompt view.
+A static, adults-only gallery of 30 video clips. Open `index.html` or deploy this folder as a static site. Every card supports video preview and MP4 download. Saved prompts are expanded by default under each card. The prominent Copy prompt button copies the full prompt directly without opening the modal. The modal switches between Video and Prompt views, with copying also available in the prompt view.
 
 Twenty-eight clips have saved prompt text: twelve original prompt mappings and sixteen matches by opening scene from the owner-supplied batch catalog. Two batch clips need confirmation. A scene match does not establish which exact prompt was used for the historical generation request.
 
@@ -14,9 +14,9 @@ Twenty-eight clips have saved prompt text: twelve original prompt mappings and s
 
 ## Categories and batch correction
 
-Categories follow supplied labels attached to matching scenes, not the legacy video filenames. Each category has its own navigation link, carousel, and scroll controls.
+Categories are derived exclusively from the attached prompt text and its mapped catalog theme, not filenames. Anime, creampie, and paired-women scenes use their explicit scene/style categories; Asian and MILF require explicit prompt/theme labels. Otherwise, blonde and brunette/dark-haired descriptions use the corresponding hair category. Clips without a confirmed prompt remain unclassified. Each category has its own navigation link, carousel, and scroll controls.
 
-Current counts: MILF (3), Asian (7), Hentai (4), Lesbian (2), Blonde (2), Latina (1), Creampie (3), Chưa phân loại (8).
+Current counts: MILF (2), Asian (8), Hentai (4), Lesbian (1), Blonde (5), Brunette (5), Creampie (3), Chưa phân loại (2).
 
 The original batch table has mismatched image/prompt pairs, and several MP4 filenames describe unrelated scenes. All eighteen batch opening frames were compared with the supplied image URLs. Sixteen prompt texts were matched by scene; `14_lesbian_sofa.mp4` and `15_lesbian_oral.mp4` remain unresolved. The detailed mapping table records source-image row, prompt-text row, category, filename, and task ID separately. Filenames remain unchanged to preserve existing URLs.
 
@@ -32,4 +32,4 @@ These owner-supplied renames were verified by complete file hashes, preserving e
 | minimax-h3-c1597g-1.mp4 | blonde1.mp4 |
 | minimax-h3-max-rf6ekc-1.mp4 | latina1.mp4 |
 
-Four older MP4 files without a recovered original prompt remain outside the gallery, as before. Files without a confirmed category remain in Chưa phân loại.
+Four older MP4 files without a recovered original prompt remain outside the gallery, as before. The two clips without confirmed prompts remain in Chưa phân loại. `milf1.mp4` is Asian because its opening-frame prompt explicitly says Asian; `latina1.mp4` is Brunette because its prompt describes dark hair without a Latina label.
