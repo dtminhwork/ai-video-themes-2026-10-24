@@ -6,7 +6,7 @@ Model: `bytedance/seedance-1.5-pro-spicy/image-to-video`; original batch setting
 
 The owner supplied 27 prompt texts and 27 image URLs. The original table pairs several images with unrelated prompt texts. Legacy MP4 filenames also describe the wrong scenes in several cases. Do not map by filename number or original table row alone.
 
-The first 18 source images were compared visually with all 18 local opening frames. The table below preserves those source-image row numbers and task IDs, while assigning prompt texts by their opening scenes. Sixteen are scene matches, not proof of the exact historical generation request. Two remain unresolved and stay unclassified until a prompt is confirmed. There are no local batch video files for source-image rows 19–27; this does not mean prompt texts 19–27 are all unused.
+The first 18 source images were compared visually with all 18 local opening frames. The table below preserves those source-image row numbers and task IDs, while assigning prompt texts by their opening scenes. Sixteen are scene matches, not proof of the exact historical generation request. The owner subsequently confirmed prompt 14 for `14_lesbian_sofa.mp4` and prompt 15 for `15_lesbian_oral.mp4`; both are now classified as Lesbian. There are no local batch video files for source-image rows 19–27; this does not mean prompt texts 19–27 are all unused.
 
 ## Video mappings
 
@@ -25,13 +25,13 @@ The first 18 source images were compared visually with all 18 local opening fram
 | 11 | 11_hentai_purple_missionary.mp4 | [Prompt 11](#prompt-11) | Hentai | Scene match | [Image 11](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/6657f25d89a96bf344efcaef7592fadd.jpg) |
 | 12 | 12_hentai_blue_ride.mp4 | [Prompt 8](#prompt-8) | Asian | Scene match | [Image 12](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/d976eb4382d276ce888aafa3dba1f7a4.jpg) |
 | 13 | 13_hentai_black_missionary.mp4 | [Prompt 7](#prompt-7) | Asian | Scene match | [Image 13](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/1d234c4b4c57707c849cdccfafb31536.jpg) |
-| 14 | 14_lesbian_sofa.mp4 | — | Chưa phân loại | Needs confirmation | [Image 14](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/54678bc4d1a3a49203415a31b1bc79ca.jpg) |
-| 15 | 15_lesbian_oral.mp4 | — | Chưa phân loại | Needs confirmation | [Image 15](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/8bb73b63e09e6b1f22495d6145c53449.jpg) |
+| 14 | 14_lesbian_sofa.mp4 | [Prompt 14](#prompt-14) | Lesbian | Owner confirmed | [Image 14](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/54678bc4d1a3a49203415a31b1bc79ca.jpg) |
+| 15 | 15_lesbian_oral.mp4 | [Prompt 15](#prompt-15) | Lesbian | Owner confirmed | [Image 15](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/8bb73b63e09e6b1f22495d6145c53449.jpg) |
 | 16 | 16_lesbian_bed.mp4 | [Prompt 16](#prompt-16) | Lesbian | Scene match | [Image 16](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/8d9df668d6ce57b9d86f608b0db8a91e.jpg) |
 | 17 | 17_lesbian_standing_oral.mp4 | [Prompt 24](#prompt-24) | Creampie | Scene match | [Image 17](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/af7b1b584bb993534a5b538d72569348.jpg) |
 | 18 | 18_lesbian_scissoring.mp4 | [Prompt 25](#prompt-25) | Creampie | Scene match | [Image 18](https://cdn3.mage.space/temp/30d/creations/E5dbg5VlEBRcAQJTFoDehqoF14A3/image/5805a2a66b2ab08cd1483f32ea2dc74f.jpg) |
 
-Unresolved: `14_lesbian_sofa.mp4` shows a bed scene rather than the couch scene in prompt 14; `15_lesbian_oral.mp4` shows one person, unlike prompt 15. No prompt is assigned to either without confirmation.
+Owner confirmation (11 Dec 2026): prompt 14 is assigned to `14_lesbian_sofa.mp4` and prompt 15 to `15_lesbian_oral.mp4`, using the exact prompt texts supplied by the owner. These confirmations supersede the earlier unresolved mapping notes. No additional video inspection was performed.
 
 ## Task IDs
 
