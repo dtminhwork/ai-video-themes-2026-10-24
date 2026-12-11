@@ -12,9 +12,14 @@ Git history checked on 11 Dec 2026: all 25 commits reachable from main and the f
 ## Batch added 11 Dec 2026
 
 - Source metadata: [batch filenames and task IDs](prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md), fetched from main at `7e06c0e51ee5c18e223894b39684ef6d0d90cc48`.
-- All 18 listed MP4 files are present locally, grouped into MILF (3), Asian (5), Hentai (5), and Lesbian (5). The eight earlier clips appear in a separate Video trước section.
+- All 18 listed MP4 files are present locally. Categories use explicit labels in filenames or original prompts, regardless of upload date. The gallery contains MILF (2), Asian (7), Hentai (5), Lesbian (5), and Chưa phân loại (7).
 - Model: `bytedance/seedance-1.5-pro-spicy/image-to-video`; 720p, 5 seconds, 9:16, audio enabled.
 - Credit ran out after video 18; videos 19–27 were not generated.
 - Detailed original prompts are absent from the repository; the source refers to an earlier conversation. Add those exact prompts when provided.
 
 Category navigation links jump to each section. Each section has its own carousel and scroll controls; existing video/prompt mappings are preserved.
+
+Category corrections:
+- Both earlier clips explicitly described as Asian in their original prompts are included in Asian.
+- `03_classy_doggystyle.mp4` is unclassified: its source labels it “Quý cô”, without an explicit MILF category.
+- Six earlier clips lack an explicit category in the available source. They remain unclassified pending owner confirmation; upload date does not determine category.
