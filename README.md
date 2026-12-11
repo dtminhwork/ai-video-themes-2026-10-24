@@ -1,14 +1,20 @@
 # Sexy 18+ Video Gallery
 
-A static, adults-only gallery of video clips. Open `index.html` or deploy this folder as a static site. Each clip can be previewed and downloaded directly.
+A static, adults-only gallery of video clips. Open `index.html` or deploy this folder as a static site. The gallery shows 26 clips: eight with original prompts and 18 new clips with filename/task metadata awaiting their original prompts. Each clip can be previewed and downloaded directly.
 
 **New prompts (10 Dec 2026):** See `prompts/new-sexy-prompts-2026-12-10.md` for the detailed 5-second prompts matching the latest 5 generated clips.
 
-**Seedance 1.5 Pro Spicy batch (11 Dec 2026):** 18 new clips generated (MILF, Asian, Hentai, Lesbian series).
+Each video card has a prompt section, also shown in the video preview, with a copy button and source link. Eight clips are matched to original prompts by exact MP4 filename. The 18 clips from 11 Dec 2026 are matched to the batch metadata by exact filename; the source file does not include their full prompts, so the gallery marks those prompts as missing. The separate MILF series references different filenames and is not assigned to them.
 
-- Metadata + filenames: `prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md`
-- Video files: place the 18 MP4s into `videos/sexy/` (filenames `01_milf_windowsill.mp4` … `18_lesbian_scissoring.mp4`). A zip of all 18 is available from the generation workspace if needed.
-- Model: `bytedance/seedance-1.5-pro-spicy/image-to-video` · 720p · 5s · 9:16 · audio on
-- Credit ran out after #18; videos 19–27 not generated.
+Git history checked on 11 Dec 2026: all 25 commits reachable from main and the first-frames-2026-10-26 tag, including deleted prompt files, historical gallery markup, and ZIP contents. [prompts-sexy.md](prompts-sexy.md) was restored unchanged from commit 49538e3 (25 Oct 2026); it was deleted in commit 34b7ec7 (27 Oct 2026). Its filename mappings recover prompts for Sexy Clip 01, 03, and 04. No matching video prompt was found for Sexy Clip 02, 05, 06, or 07; those four clips have been removed from the gallery.
 
-Update `index.html` carousel after uploading the new MP4s to show them in the gallery.
+
+## Batch added 11 Dec 2026
+
+- Source metadata: [batch filenames and task IDs](prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md), fetched from main at `7e06c0e51ee5c18e223894b39684ef6d0d90cc48`.
+- All 18 listed MP4 files are present locally, grouped into MILF (3), Asian (5), Hentai (5), and Lesbian (5). The eight earlier clips appear in a separate Video trước section.
+- Model: `bytedance/seedance-1.5-pro-spicy/image-to-video`; 720p, 5 seconds, 9:16, audio enabled.
+- Credit ran out after video 18; videos 19–27 were not generated.
+- Detailed original prompts are absent from the repository; the source refers to an earlier conversation. Add those exact prompts when provided.
+
+Category navigation links jump to each section. Each section has its own carousel and scroll controls; existing video/prompt mappings are preserved.

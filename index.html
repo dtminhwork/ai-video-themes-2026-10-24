@@ -51,127 +51,647 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 .modal-links{display:flex;justify-content:flex-end;margin-top:13px}.modal-links a{color:#d5b5f3;font-size:.85rem;text-decoration:none}.modal-links a:hover{text-decoration:underline}
 @media(max-width:640px){.site-header{padding-top:22px}.top-count{font-size:.65rem}h1{margin-top:42px}.shelf-head{margin-bottom:17px}.shelf-count{display:none}.scroll-arrow{width:34px;height:34px}.carousel{gap:14px}.clip-card{width:clamp(164px,44vw,205px);min-width:clamp(164px,44vw,205px)}.poster{border-radius:17px}.play-icon{width:45px;height:45px}.site-footer{padding-bottom:25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.prompt-details{margin-top:10px;border:1px solid var(--line);border-radius:11px;background:var(--panel);font-size:.78rem;overflow:hidden}
+.prompt-details summary{padding:11px 12px;cursor:pointer;color:#dfc7f7;font-weight:650}
+.prompt-details summary:focus-visible,.copy-prompt:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.prompt-body{padding:0 12px 12px}
+.prompt-file{display:block;color:var(--muted);font-size:.68rem;overflow-wrap:anywhere;margin:0 0 10px}
+.prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.6;margin:0;max-height:280px;overflow-y:auto;user-select:text}
+.prompt-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}
+.copy-prompt{border:1px solid #785e95;border-radius:8px;padding:8px 10px;background:#312540;color:#ead6ff;font:inherit}
+.copy-prompt:hover{background:#4a355d}
+.prompt-missing{color:var(--muted);line-height:1.6}
+.prompt-source{color:#d5b5f3;font-size:.7rem}
+.copy-status{display:block;min-height:1.3em;color:var(--muted);font-size:.7rem;margin-top:6px}
+.carousel{align-items:flex-start}
+
+.shelf{scroll-margin-top:24px}
+.shelf + .shelf{margin-top:48px}
+.category-nav{display:flex;flex-wrap:wrap;gap:10px}
+.category-nav a{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);text-decoration:none;font-size:.85rem;transition:background .2s,border-color .2s}
+.category-nav a:hover{background:#312540;border-color:#785e95}
+.category-nav span{color:var(--accent);font-size:.75rem}
 </style>
 </head>
 <body>
 <header class="site-header">
-  <div class="topline"><div class="brand">Sexy 18+</div><div class="top-count">Adults only · 12 videos</div></div>
+  <div class="topline"><div class="brand">Sexy 18+</div><div class="top-count">Adults only · 26 videos</div></div>
   <h1>Sexy video gallery.</h1>
-  <p class="intro">Twelve clips for adults. Select a video to watch it or download its MP4.</p>
+  <p class="intro">26 video trong 5 danh mục. Chọn danh mục để xem video, tải MP4 và xem prompt đã lưu.</p>
+  <nav class="category-nav" aria-label="Danh mục video"><a href="#category-milf">MILF<span>3</span></a><a href="#category-asian">Asian<span>5</span></a><a href="#category-hentai">Hentai<span>5</span></a><a href="#category-lesbian">Lesbian<span>5</span></a><a href="#category-previous">Video trước<span>8</span></a></nav>
 </header>
 <main>
-  <section class="shelf" aria-labelledby="gallery-heading">
-    <div class="shelf-head"><div class="shelf-heading"><h2 id="gallery-heading">All clips</h2><span class="shelf-count">12 videos</span></div>
-      <div class="shelf-controls"><button class="scroll-arrow prev" type="button" aria-label="Scroll clips left">←</button><button class="scroll-arrow next" type="button" aria-label="Scroll clips right">→</button></div>
+  <section class="shelf" id="category-milf" aria-labelledby="heading-milf">
+    <div class="shelf-head">
+      <div class="shelf-heading"><h2 id="heading-milf">MILF</h2><span class="shelf-count">3 videos</span></div>
+      <div class="shelf-controls">
+        <button class="scroll-arrow prev" type="button" aria-label="Cuộn MILF sang trái" aria-controls="rail-milf">←</button>
+        <button class="scroll-arrow next" type="button" aria-label="Cuộn MILF sang phải" aria-controls="rail-milf">→</button>
+      </div>
     </div>
-    <div class="carousel" tabindex="0" aria-label="Sexy clips">
+    <div class="carousel" id="rail-milf" tabindex="0" aria-label="Video MILF">
 
-<article class="clip-card">
+<article class="clip-card" data-category="milf" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66qtpnvf4c515av588fewtw">
+  <button class="poster" type="button" data-src="videos/sexy/01_milf_windowsill.mp4" data-title="Video 01 · Batch 11/12" aria-label="Play Video 01 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/01_milf_windowsill.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 01 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/01_milf_windowsill.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">01_milf_windowsill.mp4</code>
+      <p>MILF – bệ cửa sổ, cưỡi</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66qtpnvf4c515av588fewtw</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="milf" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66qv3qmwkbrn67dwnry91rr">
+  <button class="poster" type="button" data-src="videos/sexy/02_milf_bed.mp4" data-title="Video 02 · Batch 11/12" aria-label="Play Video 02 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/02_milf_bed.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 02 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/02_milf_bed.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">02_milf_bed.mp4</code>
+      <p>MILF – giường, missionary</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66qv3qmwkbrn67dwnry91rr</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="milf" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vjx6h3a47wby4wajp2p58">
+  <button class="poster" type="button" data-src="videos/sexy/03_classy_doggystyle.mp4" data-title="Video 03 · Batch 11/12" aria-label="Play Video 03 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/03_classy_doggystyle.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 03 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/03_classy_doggystyle.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">03_classy_doggystyle.mp4</code>
+      <p>Quý cô – doggystyle</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vjx6h3a47wby4wajp2p58</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+    </div>
+  </section>
+
+  <section class="shelf" id="category-asian" aria-labelledby="heading-asian">
+    <div class="shelf-head">
+      <div class="shelf-heading"><h2 id="heading-asian">Asian</h2><span class="shelf-count">5 videos</span></div>
+      <div class="shelf-controls">
+        <button class="scroll-arrow prev" type="button" aria-label="Cuộn Asian sang trái" aria-controls="rail-asian">←</button>
+        <button class="scroll-arrow next" type="button" aria-label="Cuộn Asian sang phải" aria-controls="rail-asian">→</button>
+      </div>
+    </div>
+    <div class="carousel" id="rail-asian" tabindex="0" aria-label="Video Asian">
+
+<article class="clip-card" data-category="asian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vmtfzx6bea4dvp6yemjxr">
+  <button class="poster" type="button" data-src="videos/sexy/04_asian_masturbate.mp4" data-title="Video 04 · Batch 11/12" aria-label="Play Video 04 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/04_asian_masturbate.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 04 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/04_asian_masturbate.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">04_asian_masturbate.mp4</code>
+      <p>Asian – tự sướng trên giường</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vmtfzx6bea4dvp6yemjxr</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="asian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vmvc85qhzc09j2vwjft6g">
+  <button class="poster" type="button" data-src="videos/sexy/05_asian_window_jeans.mp4" data-title="Video 05 · Batch 11/12" aria-label="Play Video 05 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/05_asian_window_jeans.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 05 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/05_asian_window_jeans.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">05_asian_window_jeans.mp4</code>
+      <p>Asian – cửa sổ, jeans</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vmvc85qhzc09j2vwjft6g</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="asian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vmwbjntqh0j1p7y8737ng">
+  <button class="poster" type="button" data-src="videos/sexy/06_asian_chair_ride.mp4" data-title="Video 06 · Batch 11/12" aria-label="Play Video 06 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/06_asian_chair_ride.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 06 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/06_asian_chair_ride.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">06_asian_chair_ride.mp4</code>
+      <p>Asian – ghế, ngồi cưỡi</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vmwbjntqh0j1p7y8737ng</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="asian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vq701j3wqjrgknh0k9vtm">
+  <button class="poster" type="button" data-src="videos/sexy/07_asian_window_doggy.mp4" data-title="Video 07 · Batch 11/12" aria-label="Play Video 07 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/07_asian_window_doggy.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 07 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/07_asian_window_doggy.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">07_asian_window_doggy.mp4</code>
+      <p>Asian – cửa sổ, doggystyle</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vq701j3wqjrgknh0k9vtm</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="asian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vq8bwxnmty95hews6exdc">
+  <button class="poster" type="button" data-src="videos/sexy/08_asian_sofa_missionary.mp4" data-title="Video 08 · Batch 11/12" aria-label="Play Video 08 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/08_asian_sofa_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 08 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/08_asian_sofa_missionary.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">08_asian_sofa_missionary.mp4</code>
+      <p>Asian – sofa, missionary</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vq8bwxnmty95hews6exdc</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+    </div>
+  </section>
+
+  <section class="shelf" id="category-hentai" aria-labelledby="heading-hentai">
+    <div class="shelf-head">
+      <div class="shelf-heading"><h2 id="heading-hentai">Hentai</h2><span class="shelf-count">5 videos</span></div>
+      <div class="shelf-controls">
+        <button class="scroll-arrow prev" type="button" aria-label="Cuộn Hentai sang trái" aria-controls="rail-hentai">←</button>
+        <button class="scroll-arrow next" type="button" aria-label="Cuộn Hentai sang phải" aria-controls="rail-hentai">→</button>
+      </div>
+    </div>
+    <div class="carousel" id="rail-hentai" tabindex="0" aria-label="Video Hentai">
+
+<article class="clip-card" data-category="hentai" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vq9eym9rkrv5vz8c2wrcm">
+  <button class="poster" type="button" data-src="videos/sexy/09_hentai_pink_ahegao.mp4" data-title="Video 09 · Batch 11/12" aria-label="Play Video 09 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/09_hentai_pink_ahegao.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 09 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/09_hentai_pink_ahegao.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">09_hentai_pink_ahegao.mp4</code>
+      <p>Hentai – tóc hồng, ahegao</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vq9eym9rkrv5vz8c2wrcm</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="hentai" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vsgntt8c6sayn1g7nvmd8">
+  <button class="poster" type="button" data-src="videos/sexy/10_hentai_twintails.mp4" data-title="Video 10 · Batch 11/12" aria-label="Play Video 10 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/10_hentai_twintails.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 10 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/10_hentai_twintails.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">10_hentai_twintails.mp4</code>
+      <p>Hentai – tóc hai bím</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vsgntt8c6sayn1g7nvmd8</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="hentai" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vshjvghja7q9ya7yfdq9m">
+  <button class="poster" type="button" data-src="videos/sexy/11_hentai_purple_missionary.mp4" data-title="Video 11 · Batch 11/12" aria-label="Play Video 11 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/11_hentai_purple_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 11 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/11_hentai_purple_missionary.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">11_hentai_purple_missionary.mp4</code>
+      <p>Hentai – tóc tím, missionary</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vshjvghja7q9ya7yfdq9m</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="hentai" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vsjb2fn4cbfk20tc9d090">
+  <button class="poster" type="button" data-src="videos/sexy/12_hentai_blue_ride.mp4" data-title="Video 12 · Batch 11/12" aria-label="Play Video 12 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/12_hentai_blue_ride.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 12 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/12_hentai_blue_ride.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">12_hentai_blue_ride.mp4</code>
+      <p>Hentai – tóc xanh, cưỡi</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vsjb2fn4cbfk20tc9d090</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="hentai" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vvqeyzkpjyxdjdxgfhgw0">
+  <button class="poster" type="button" data-src="videos/sexy/13_hentai_black_missionary.mp4" data-title="Video 13 · Batch 11/12" aria-label="Play Video 13 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/13_hentai_black_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 13 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/13_hentai_black_missionary.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">13_hentai_black_missionary.mp4</code>
+      <p>Hentai – tóc đen, missionary</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vvqeyzkpjyxdjdxgfhgw0</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+    </div>
+  </section>
+
+  <section class="shelf" id="category-lesbian" aria-labelledby="heading-lesbian">
+    <div class="shelf-head">
+      <div class="shelf-heading"><h2 id="heading-lesbian">Lesbian</h2><span class="shelf-count">5 videos</span></div>
+      <div class="shelf-controls">
+        <button class="scroll-arrow prev" type="button" aria-label="Cuộn Lesbian sang trái" aria-controls="rail-lesbian">←</button>
+        <button class="scroll-arrow next" type="button" aria-label="Cuộn Lesbian sang phải" aria-controls="rail-lesbian">→</button>
+      </div>
+    </div>
+    <div class="carousel" id="rail-lesbian" tabindex="0" aria-label="Video Lesbian">
+
+<article class="clip-card" data-category="lesbian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vvr3wn0jrprvfbnf9k0xc">
+  <button class="poster" type="button" data-src="videos/sexy/14_lesbian_sofa.mp4" data-title="Video 14 · Batch 11/12" aria-label="Play Video 14 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/14_lesbian_sofa.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 14 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/14_lesbian_sofa.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">14_lesbian_sofa.mp4</code>
+      <p>Lesbian – sofa</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vvr3wn0jrprvfbnf9k0xc</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="lesbian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vvrx9mgr906qvfbxnm6bg">
+  <button class="poster" type="button" data-src="videos/sexy/15_lesbian_oral.mp4" data-title="Video 15 · Batch 11/12" aria-label="Play Video 15 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/15_lesbian_oral.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 15 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/15_lesbian_oral.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">15_lesbian_oral.mp4</code>
+      <p>Lesbian – oral</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vvrx9mgr906qvfbxnm6bg</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="lesbian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vxp5ef412cs4q5xe1vss4">
+  <button class="poster" type="button" data-src="videos/sexy/16_lesbian_bed.mp4" data-title="Video 16 · Batch 11/12" aria-label="Play Video 16 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/16_lesbian_bed.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 16 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/16_lesbian_bed.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">16_lesbian_bed.mp4</code>
+      <p>Lesbian – trên giường</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vxp5ef412cs4q5xe1vss4</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="lesbian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vxpy5k5h2zgvghhf1hxwc">
+  <button class="poster" type="button" data-src="videos/sexy/17_lesbian_standing_oral.mp4" data-title="Video 17 · Batch 11/12" aria-label="Play Video 17 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/17_lesbian_standing_oral.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 17 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/17_lesbian_standing_oral.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">17_lesbian_standing_oral.mp4</code>
+      <p>Lesbian – đứng, quỳ oral</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vxpy5k5h2zgvghhf1hxwc</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+<article class="clip-card" data-category="lesbian" data-prompt-status="missing" data-batch="2026-12-11" data-task-id="job_06h66vxqkn6g4rdvn106bgx6tw">
+  <button class="poster" type="button" data-src="videos/sexy/18_lesbian_scissoring.mp4" data-title="Video 18 · Batch 11/12" aria-label="Play Video 18 · Batch 11/12">
+    <video class="card-preview" data-src="videos/sexy/18_lesbian_scissoring.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <span class="poster-shade"></span><span class="media-badge">18+</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Video 18 · Batch 11/12</span>
+  </button>
+  <a class="download-card" href="videos/sexy/18_lesbian_scissoring.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Thông tin / prompt</summary>
+    <div class="prompt-body">
+      <code class="prompt-file">18_lesbian_scissoring.mp4</code>
+      <p>Lesbian – scissoring</p>
+      <p class="prompt-missing">Chưa có prompt gốc trong repo. Thông tin hiện được ghép theo tên file trong bảng nguồn.</p>
+      <code class="prompt-file">Task ID: job_06h66vxqkn6g4rdvn106bgx6tw</code>
+      <div class="prompt-actions"><a class="prompt-source" href="prompts/seedance-1.5-pro-spicy-batch-2026-12-11.md" target="_blank" rel="noopener">Bảng nguồn ↗</a></div>
+    </div>
+  </details>
+</article>
+
+    </div>
+  </section>
+
+  <section class="shelf" id="category-previous" aria-labelledby="heading-previous">
+    <div class="shelf-head">
+      <div class="shelf-heading"><h2 id="heading-previous">Video trước</h2><span class="shelf-count">8 videos</span></div>
+      <div class="shelf-controls">
+        <button class="scroll-arrow prev" type="button" aria-label="Cuộn Video trước sang trái" aria-controls="rail-previous">←</button>
+        <button class="scroll-arrow next" type="button" aria-label="Cuộn Video trước sang phải" aria-controls="rail-previous">→</button>
+      </div>
+    </div>
+    <div class="carousel" id="rail-previous" tabindex="0" aria-label="Video Video trước">
+
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" data-title="Red Lingerie Couch" aria-label="Play Red Lingerie Couch">
     <video class="card-preview" data-src="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Red Lingerie Couch</span>
   </button>
   <a class="download-card" href="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">seedance-1.5-pro-spicy-h53ms4-1.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young woman with long black hair sits on a dark brown leather couch wearing a sheer red bra and matching thong, looking at the camera with a soft smile.
+
+0.0–1.2 seconds: She slowly pulls the red bra straps down and removes the bra completely, exposing her full breasts. She holds the bra out to the side.
+1.2–3.0 seconds: She slides the red thong off and tosses it aside. A man enters the frame; she leans back and spreads her legs as he positions himself between them.
+3.0–5.0 seconds: He enters her and begins thrusting. Her mouth opens in pleasure, head tilting back. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous gentle push-in; warm indoor lighting, highly detailed skin and fabric. Sound (if supported): soft fabric sounds, skin contact, quiet moans. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts/new-sexy-prompts-2026-12-10.md" target="_blank" rel="noopener">File prompt gốc ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/minimax-h3-c1597g-1.mp4" data-title="Blonde Floral Undress" aria-label="Play Blonde Floral Undress">
     <video class="card-preview" data-src="videos/sexy/minimax-h3-c1597g-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Blonde Floral Undress</span>
   </button>
   <a class="download-card" href="videos/sexy/minimax-h3-c1597g-1.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">minimax-h3-c1597g-1.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young blonde woman with long wavy hair and soft natural makeup lies on a bed, wearing a white floral lace bralette with thin straps and a small bow, looking at the camera with a slight smile.
+
+0.0–1.2 seconds: She slowly bites her lower lip and shifts her body slightly. Her hand moves up to gently squeeze one breast through the thin lace fabric.
+1.2–3.5 seconds: She pulls the bralette down, fully exposing her breasts. One hand continues massaging her breast while the other slides down between her legs, rubbing herself slowly over her panties. Her expression becomes more aroused, eyes half-closed.
+3.5–5.0 seconds: She pulls her panties to the side and starts fingering herself with two fingers, hips moving slightly. Focus racks to her pleasure-filled face as she soft-moans. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous slow push-in and gentle orbit; soft bedroom lighting, highly detailed skin texture, realistic fabric and wetness. Sound (if supported): soft breathing, quiet wet sounds, low intimate moans. Keep movement natural and readable. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts/new-sexy-prompts-2026-12-10.md" target="_blank" rel="noopener">File prompt gốc ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/minimax-h3-max-rc8wvw-1.mp4" data-title="Asian White Tee Bed" aria-label="Play Asian White Tee Bed">
     <video class="card-preview" data-src="videos/sexy/minimax-h3-max-rc8wvw-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian White Tee Bed</span>
   </button>
   <a class="download-card" href="videos/sexy/minimax-h3-max-rc8wvw-1.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">minimax-h3-max-rc8wvw-1.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young Asian woman with long dark hair lies on a white hotel bed, wearing a tight white cropped t-shirt and grey shorts, looking at the camera with a soft smile while taking a selfie.
+
+0.0–1.3 seconds: She lowers the phone, smiles more, and begins pulling the white t-shirt up over her head, exposing her breasts.
+1.3–3.2 seconds: She removes the t-shirt completely and slides the grey shorts down. A man appears between her legs and starts penetrating her.
+3.2–5.0 seconds: He thrusts steadily while she lies back with her mouth open in pleasure, one arm raised near her head. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous natural handheld-style movement; soft hotel lighting, highly detailed skin. Sound (if supported): fabric rustle, skin contact, quiet moans. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts/new-sexy-prompts-2026-12-10.md" target="_blank" rel="noopener">File prompt gốc ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/minimax-h3-max-rf6ekc-1.mp4" data-title="Office Desk Oral" aria-label="Play Office Desk Oral">
     <video class="card-preview" data-src="videos/sexy/minimax-h3-max-rf6ekc-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Office Desk Oral</span>
   </button>
   <a class="download-card" href="videos/sexy/minimax-h3-max-rf6ekc-1.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">minimax-h3-max-rf6ekc-1.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young woman with long dark wavy hair sits on an office desk wearing a white button-up shirt with deep cleavage and a tight black pencil skirt, looking at the camera.
+
+0.0–1.2 seconds: She slowly lifts the black skirt up to her waist, revealing she is not wearing panties.
+1.2–3.0 seconds: A man in a white shirt kneels in front of her and begins licking her. She looks down at him with her mouth slightly open.
+3.0–5.0 seconds: He continues oral sex more intensely. Her head tilts back, eyes closing in pleasure, mouth open. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous controlled shot with slight push-in; bright modern office lighting, highly detailed skin and clothing. Sound (if supported): soft clothing movement, wet oral sounds, quiet moans. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts/new-sexy-prompts-2026-12-10.md" target="_blank" rel="noopener">File prompt gốc ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" data-title="Black Lingerie Mirror" aria-label="Play Black Lingerie Mirror">
     <video class="card-preview" data-src="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Black Lingerie Mirror</span>
   </button>
   <a class="download-card" href="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">9f3a3b420c9e861c3a8cc91412aa3daa.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young Asian woman with short messy black hair kneels on a bed in a hotel room, wearing a black bra and black panties, with a large mirror behind her reflecting her body.
+
+0.0–1.5 seconds: She removes the black bra and drops it on the bed, fully exposing her breasts. She looks at the camera with a soft expression.
+1.5–3.2 seconds: She slides the black panties down and off. A man in a black t-shirt appears behind her, places his hands on her hips and starts penetrating her from behind.
+3.2–5.0 seconds: He thrusts while she braces herself on the bed. The mirror clearly shows both of them. Her expression becomes more intense. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous shot keeping the mirror reflection visible; warm bedroom lamp lighting, highly detailed skin. Sound (if supported): fabric sounds, skin contact, quiet moans. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts/new-sexy-prompts-2026-12-10.md" target="_blank" rel="noopener">File prompt gốc ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" data-title="Sexy Clip 01" aria-label="Play Sexy Clip 01">
     <video class="card-preview" data-src="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 01</span>
   </button>
   <a class="download-card" href="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">070064ddf5af47d4d0aa913259b5d070.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young blonde woman with long honey-blonde hair lies on her side on a cozy bed, wearing an oversized beige sweater that has slipped off one shoulder.
+
+0.0–1.3 seconds: She sits up slowly, pulls the sweater over her head and tosses it aside, revealing she is completely naked underneath. A man climbs onto the bed beside her.
+1.3–3.5 seconds: She lies back, spreads her legs, and guides him inside her. He begins slow, deep thrusts while she wraps her legs around him. Camera performs a gentle orbit around the bed.
+3.5–5.0 seconds: Their movements intensify. Focus racks from their bodies to her face as she arches and gasps. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous controlled orbit and rack focus; soft warm lamp light, highly detailed skin and bedding. Sound (if supported): soft fabric, skin contact, quiet moans and breathing. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts-sexy.md" target="_blank" rel="noopener">File prompt gốc ↗</a><a class="prompt-source" href="https://github.com/dtminhwork/ai-video-themes-2026-10-24/blob/49538e3885ce62d4dc5a7f8282d1717732243cb7/prompts-sexy.md" target="_blank" rel="noopener">Nguồn Git ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
-  <button class="poster" type="button" data-src="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.mp4" data-title="Sexy Clip 02" aria-label="Play Sexy Clip 02">
-    <video class="card-preview" data-src="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-    <span class="poster-shade"></span><span class="media-badge">18+</span>
-    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 02</span>
-  </button>
-  <a class="download-card" href="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.mp4" download>↓ Download MP4</a>
-</article>
-
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" data-title="Sexy Clip 03" aria-label="Play Sexy Clip 03">
     <video class="card-preview" data-src="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 03</span>
   </button>
   <a class="download-card" href="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" download>↓ Download MP4</a>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">468c4f3825ac5c1d2accc1bda70ab5f1.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
+
+Opening frame: A beautiful young blonde woman with short platinum hair stands in a sunlit bedroom wearing delicate pink lace lingerie, smiling softly.
+
+0.0–1.2 seconds: She turns slightly and begins sliding the thin straps of her camisole off her shoulders. A man approaches from behind and wraps his arms around her waist.
+1.2–3.6 seconds: She pushes the lace shorts down, bends forward against the bed, and he enters her from behind in one smooth motion. He thrusts steadily while she grips the bed sheets. Camera slowly circles them.
+3.6–5.0 seconds: Thrusts deepen. Focus racks to her face as she looks back over her shoulder with pleasure. Hold the final image clearly for the last 0.3 seconds.
+
+Camera and visual style: One continuous controlled orbit and rack focus; warm golden sunlight, highly detailed lace and skin. Sound (if supported): soft fabric sounds, skin contact, quiet moans. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts-sexy.md" target="_blank" rel="noopener">File prompt gốc ↗</a><a class="prompt-source" href="https://github.com/dtminhwork/ai-video-themes-2026-10-24/blob/49538e3885ce62d4dc5a7f8282d1717732243cb7/prompts-sexy.md" target="_blank" rel="noopener">Nguồn Git ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
-<article class="clip-card">
+<article class="clip-card" data-category="previous">
   <button class="poster" type="button" data-src="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" data-title="Sexy Clip 04" aria-label="Play Sexy Clip 04">
     <video class="card-preview" data-src="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 04</span>
   </button>
   <a class="download-card" href="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" download>↓ Download MP4</a>
-</article>
+  <details class="prompt-details">
+    <summary>Xem prompt</summary>
+    <div class="prompt-body">
+    <code class="prompt-file">7b212362b182f1fc9d97fb8d95fc72f7.mp4</code>
+    <pre class="prompt-text" tabindex="0">Create a 5-second, 9:16 portrait image-to-video clip. Use the supplied image as the exact first frame; do not replace it with a new opening shot. Preserve its composition, characters, costumes, setting, lighting, and visible objects at 0.0 seconds.
 
-<article class="clip-card">
-  <button class="poster" type="button" data-src="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.mp4" data-title="Sexy Clip 05" aria-label="Play Sexy Clip 05">
-    <video class="card-preview" data-src="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-    <span class="poster-shade"></span><span class="media-badge">18+</span>
-    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 05</span>
-  </button>
-  <a class="download-card" href="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.mp4" download>↓ Download MP4</a>
-</article>
+Opening frame: A beautiful young blonde woman with long wavy golden hair sits on the edge of a luxurious bed in a soft white silk robe, looking calmly at the camera.
 
-<article class="clip-card">
-  <button class="poster" type="button" data-src="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.mp4" data-title="Sexy Clip 06" aria-label="Play Sexy Clip 06">
-    <video class="card-preview" data-src="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-    <span class="poster-shade"></span><span class="media-badge">18+</span>
-    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 06</span>
-  </button>
-  <a class="download-card" href="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.mp4" download>↓ Download MP4</a>
-</article>
+0.0–1.3 seconds: She slowly pulls the robe open and lets it slide off her shoulders, revealing her bare breasts. A man steps into frame beside the bed.
+1.3–3.5 seconds: She drops to her knees on the soft carpet, frees his erect penis, and takes it into her mouth, sucking slowly and deeply with both hands on his thighs. Camera performs a gentle low orbit.
+3.5–5.0 seconds: She continues passionate oral sex, eyes looking up, saliva glistening. Focus racks to her face. Hold the final image clearly for the last 0.3 seconds.
 
-<article class="clip-card">
-  <button class="poster" type="button" data-src="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.mp4" data-title="Sexy Clip 07" aria-label="Play Sexy Clip 07">
-    <video class="card-preview" data-src="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-    <span class="poster-shade"></span><span class="media-badge">18+</span>
-    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 07</span>
-  </button>
-  <a class="download-card" href="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.mp4" download>↓ Download MP4</a>
+Camera and visual style: One continuous controlled orbit and rack focus; soft morning light, highly detailed skin and fabric. Sound (if supported): soft fabric rustle, wet sucking sounds, quiet breathing. One continuous shot, no cuts, no extra limbs, no face changes, no text or watermarks.</pre>
+    <div class="prompt-actions"><button class="copy-prompt" type="button">Sao chép prompt</button><a class="prompt-source" href="prompts-sexy.md" target="_blank" rel="noopener">File prompt gốc ↗</a><a class="prompt-source" href="https://github.com/dtminhwork/ai-video-themes-2026-10-24/blob/49538e3885ce62d4dc5a7f8282d1717732243cb7/prompts-sexy.md" target="_blank" rel="noopener">Nguồn Git ↗</a></div>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+    </div>
+  </details>
 </article>
 
     </div>
@@ -181,19 +701,25 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 <dialog class="video-modal" id="video-modal" aria-label="Video preview">
   <div class="modal-head"><h2 id="modal-title"></h2><button class="modal-close" type="button" aria-label="Close video">×</button></div>
   <video id="modal-video" controls playsinline preload="metadata"></video>
+  <div id="modal-prompt"></div>
   <div class="modal-links"><a id="download-video" download>Download MP4 ↓</a></div>
 </dialog>
 <script>
-const rail=document.querySelector('.carousel');
-const arrows=document.querySelectorAll('.scroll-arrow');
-function updateArrows(){
-  arrows[0].disabled=rail.scrollLeft<=2;
-  arrows[1].disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-3;
-}
-arrows.forEach((button,index)=>button.addEventListener('click',()=>rail.scrollBy({left:(index?1:-1)*rail.clientWidth*.82,behavior:'smooth'})));
-rail.addEventListener('scroll',updateArrows,{passive:true});
-window.addEventListener('resize',updateArrows);
-updateArrows();
+const updateShelfArrows=[...document.querySelectorAll('.shelf')].map(shelf=>{
+  const rail=shelf.querySelector('.carousel');
+  const previous=shelf.querySelector('.prev');
+  const next=shelf.querySelector('.next');
+  function updateArrows(){
+    previous.disabled=rail.scrollLeft<=2;
+    next.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-3;
+  }
+  previous.addEventListener('click',()=>rail.scrollBy({left:-rail.clientWidth*.82,behavior:'smooth'}));
+  next.addEventListener('click',()=>rail.scrollBy({left:rail.clientWidth*.82,behavior:'smooth'}));
+  rail.addEventListener('scroll',updateArrows,{passive:true});
+  updateArrows();
+  return updateArrows;
+});
+window.addEventListener('resize',()=>updateShelfArrows.forEach(update=>update()));
 const modal=document.getElementById('video-modal');
 const player=document.getElementById('modal-video');
 const downloadVideo=document.getElementById('download-video');
@@ -211,6 +737,11 @@ if('IntersectionObserver' in window){
 document.querySelectorAll('.poster').forEach(button=>button.addEventListener('click',()=>{
   previews.forEach(preview=>preview.pause());
   document.getElementById('modal-title').textContent=button.dataset.title;
+  const promptDetails=button.closest('.clip-card').querySelector('.prompt-details').cloneNode(true);
+  promptDetails.open=true;
+  const copyStatus=promptDetails.querySelector('.copy-status');
+  if(copyStatus)copyStatus.textContent='';
+  document.getElementById('modal-prompt').replaceChildren(promptDetails);
   player.src=button.dataset.src;
   downloadVideo.href=button.dataset.src;
   modal.showModal();
@@ -221,6 +752,33 @@ modal.addEventListener('click',event=>{if(event.target===modal)modal.close()});
 modal.addEventListener('close',()=>{
   player.pause();player.removeAttribute('src');player.load();
   previews.filter(preview=>preview.dataset.visible==='1').forEach(preview=>preview.play().catch(()=>{}));
+});
+
+async function copyPrompt(text){
+  if(navigator.clipboard && window.isSecureContext){
+    try{await navigator.clipboard.writeText(text);return true;}catch{}
+  }
+  const field=document.createElement('textarea');
+  field.value=text;
+  field.setAttribute('aria-label','Prompt cần sao chép');
+  field.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;';
+  (modal.open?modal:document.body).appendChild(field);
+  field.select();
+  let copied=false;
+  try{copied=document.execCommand('copy');}catch{}
+  field.remove();
+  return copied;
+}
+document.addEventListener('click',async event=>{
+  const button=event.target.closest('.copy-prompt');
+  if(!button)return;
+  const details=button.closest('.prompt-details');
+  const status=details.querySelector('.copy-status');
+  button.disabled=true;
+  const copied=await copyPrompt(details.querySelector('.prompt-text').textContent);
+  status.textContent=copied?'Đã sao chép prompt.':'Chưa sao chép được. Hãy chọn và sao chép nội dung prompt bên trên.';
+  button.disabled=false;
+  button.focus();
 });
 </script>
 </body>
