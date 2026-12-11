@@ -34,8 +34,8 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 .carousel::-webkit-scrollbar{display:none}
 .clip-card{width:clamp(174px,20vw,248px);min-width:clamp(174px,20vw,248px);scroll-snap-align:start}
 .poster{position:relative;display:block;width:100%;aspect-ratio:9/16;border:1px solid #3b3544;border-radius:19px;overflow:hidden;background:#1d1924;padding:0;text-align:left;color:inherit;box-shadow:0 10px 32px #0004}
-.poster video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
-.poster:hover video{transform:scale(1.045)}
+.poster img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.poster:hover img{transform:scale(1.045)}
 .poster-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0006 0%,transparent 26%,transparent 53%,#07050aeb 100%);pointer-events:none}
 .media-badge{position:absolute;top:12px;left:12px;padding:7px 9px;border:1px solid #ffffff57;border-radius:999px;background:#0d0b12a8;backdrop-filter:blur(8px);font-size:.65rem;letter-spacing:.1em;font-weight:800}
 .play-icon{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:30px;height:30px;border:1px solid #ffffff80;border-radius:50%;background:#0d0b12a8;backdrop-filter:blur(7px);font-size:.67rem;padding-left:2px;opacity:.92}
@@ -44,6 +44,7 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 .download-card:hover{background:#4a355d;border-color:#ad86d0}
 .card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:11px}
 .card-actions .download-card{margin-top:0}
+.card-actions .download-webp{grid-column:1/-1;order:1}
 .view-prompt,.card-actions .copy-prompt-direct{min-height:38px;border:1px solid #c8a4ff;border-radius:11px;background:#604189;color:#fff;font-size:.75rem;font-weight:700;padding:8px}
 .view-prompt:hover,.card-actions .copy-prompt-direct:hover{background:#7954a7}
 .site-footer{padding-bottom:34px;color:var(--muted);font-size:.8rem}
@@ -85,10 +86,10 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 </head>
 <body>
 <header class="site-header">
-  <div class="topline"><div class="brand">Sexy 18+</div><div class="top-count">Adults only · 30 videos</div></div>
+  <div class="topline"><div class="brand">Sexy 18+</div><div class="top-count">Adults only · 34 videos</div></div>
   <h1>Sexy video gallery.</h1>
-  <p class="intro">30 video · 28 video có prompt. Prompt hiển thị dưới mỗi video; bấm “Copy prompt” để sao chép ngay.</p>
-  <nav class="category-nav" aria-label="Danh mục video"><a href="#category-milf">MILF<span>2</span></a><a href="#category-asian">Asian<span>8</span></a><a href="#category-hentai">Hentai<span>4</span></a><a href="#category-lesbian">Lesbian<span>1</span></a><a href="#category-blonde">Blonde<span>5</span></a><a href="#category-brunette">Brunette<span>5</span></a><a href="#category-creampie">Creampie<span>3</span></a><a href="#category-unclassified">Chưa phân loại<span>2</span></a></nav>
+  <p class="intro">34 clip · Preview WebP động · 28 clip có prompt. Prompt hiển thị dưới mỗi video; bấm “Copy prompt” để sao chép ngay.</p>
+  <nav class="category-nav" aria-label="Danh mục video"><a href="#category-milf">MILF<span>2</span></a><a href="#category-asian">Asian<span>8</span></a><a href="#category-hentai">Hentai<span>4</span></a><a href="#category-lesbian">Lesbian<span>1</span></a><a href="#category-blonde">Blonde<span>5</span></a><a href="#category-brunette">Brunette<span>5</span></a><a href="#category-creampie">Creampie<span>3</span></a><a href="#category-unclassified">Chưa phân loại<span>6</span></a></nav>
 </header>
 <main>
   <section class="shelf" id="category-milf" aria-labelledby="heading-milf">
@@ -103,13 +104,14 @@ h2{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;letter-spacing:-.04em;m
 
 <article class="clip-card" data-source-image-number="1" data-catalog-prompt-number="1" data-category="milf" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66qtpnvf4c515av588fewtw">
   <button class="poster" type="button" data-src="videos/sexy/01_milf_windowsill.mp4" data-title="MILF – bệ cửa sổ, cưỡi" aria-label="Play MILF – bệ cửa sổ, cưỡi">
-    <video class="card-preview" data-src="videos/sexy/01_milf_windowsill.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/01_milf_windowsill.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">MILF – bệ cửa sổ, cưỡi</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/01_milf_windowsill.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/01_milf_windowsill.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -133,13 +135,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="7" data-catalog-prompt-number="2" data-category="milf" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vq701j3wqjrgknh0k9vtm">
   <button class="poster" type="button" data-src="videos/sexy/07_asian_window_doggy.mp4" data-title="MILF – giường, missionary" aria-label="Play MILF – giường, missionary">
-    <video class="card-preview" data-src="videos/sexy/07_asian_window_doggy.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/07_asian_window_doggy.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">MILF – giường, missionary</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/07_asian_window_doggy.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/07_asian_window_doggy.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -176,13 +179,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="asian" data-prompt-status="available" data-owner-prompt="4" data-batch="2026-12-11" data-task-id="8ce69214d34b4c09b">
   <button class="poster" type="button" data-src="videos/sexy/milf1.mp4" data-title="Asian · Night Office" aria-label="Play Asian · Night Office">
-    <video class="card-preview" data-src="videos/sexy/milf1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/milf1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian · Night Office</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/milf1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/milf1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -203,13 +207,14 @@ Camera and visual style: One continuous controlled orbit and gentle rack focus; 
 
 <article class="clip-card" data-source-image-number="5" data-catalog-prompt-number="5" data-category="asian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vmvc85qhzc09j2vwjft6g">
   <button class="poster" type="button" data-src="videos/sexy/05_asian_window_jeans.mp4" data-title="Asian – cửa sổ, jeans" aria-label="Play Asian – cửa sổ, jeans">
-    <video class="card-preview" data-src="videos/sexy/05_asian_window_jeans.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/05_asian_window_jeans.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian – cửa sổ, jeans</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/05_asian_window_jeans.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/05_asian_window_jeans.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -233,13 +238,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="asian">
   <button class="poster" type="button" data-src="videos/sexy/asian1.mp4" data-title="Asian White Tee Bed" aria-label="Play Asian White Tee Bed">
-    <video class="card-preview" data-src="videos/sexy/asian1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/asian1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian White Tee Bed</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/asian1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/asian1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -262,13 +268,14 @@ Camera and visual style: One continuous natural handheld-style movement; soft ho
 
 <article class="clip-card" data-category="asian">
   <button class="poster" type="button" data-src="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" data-title="Black Lingerie Mirror" aria-label="Play Black Lingerie Mirror">
-    <video class="card-preview" data-src="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Black Lingerie Mirror</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/9f3a3b420c9e861c3a8cc91412aa3daa.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -291,13 +298,14 @@ Camera and visual style: One continuous shot keeping the mirror reflection visib
 
 <article class="clip-card" data-source-image-number="9" data-catalog-prompt-number="6" data-category="asian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vq9eym9rkrv5vz8c2wrcm">
   <button class="poster" type="button" data-src="videos/sexy/09_hentai_pink_ahegao.mp4" data-title="Asian – ghế, ngồi cưỡi" aria-label="Play Asian – ghế, ngồi cưỡi">
-    <video class="card-preview" data-src="videos/sexy/09_hentai_pink_ahegao.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/09_hentai_pink_ahegao.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian – ghế, ngồi cưỡi</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/09_hentai_pink_ahegao.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/09_hentai_pink_ahegao.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -321,13 +329,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="12" data-catalog-prompt-number="8" data-category="asian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vsjb2fn4cbfk20tc9d090">
   <button class="poster" type="button" data-src="videos/sexy/12_hentai_blue_ride.mp4" data-title="Asian – sofa, missionary" aria-label="Play Asian – sofa, missionary">
-    <video class="card-preview" data-src="videos/sexy/12_hentai_blue_ride.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/12_hentai_blue_ride.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian – sofa, missionary</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/12_hentai_blue_ride.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/12_hentai_blue_ride.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -351,13 +360,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="13" data-catalog-prompt-number="7" data-category="asian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vvqeyzkpjyxdjdxgfhgw0">
   <button class="poster" type="button" data-src="videos/sexy/13_hentai_black_missionary.mp4" data-title="Asian – cửa sổ, doggystyle" aria-label="Play Asian – cửa sổ, doggystyle">
-    <video class="card-preview" data-src="videos/sexy/13_hentai_black_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/13_hentai_black_missionary.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian – cửa sổ, doggystyle</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/13_hentai_black_missionary.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/13_hentai_black_missionary.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -381,13 +391,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="3" data-catalog-prompt-number="4" data-category="asian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vjx6h3a47wby4wajp2p58">
   <button class="poster" type="button" data-src="videos/sexy/03_classy_doggystyle.mp4" data-title="Asian – tự sướng trên giường" aria-label="Play Asian – tự sướng trên giường">
-    <video class="card-preview" data-src="videos/sexy/03_classy_doggystyle.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/03_classy_doggystyle.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Asian – tự sướng trên giường</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/03_classy_doggystyle.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/03_classy_doggystyle.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -424,13 +435,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="2" data-catalog-prompt-number="12" data-category="hentai" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66qv3qmwkbrn67dwnry91rr">
   <button class="poster" type="button" data-src="videos/sexy/02_milf_bed.mp4" data-title="Hentai – tóc xanh, cưỡi" aria-label="Play Hentai – tóc xanh, cưỡi">
-    <video class="card-preview" data-src="videos/sexy/02_milf_bed.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/02_milf_bed.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Hentai – tóc xanh, cưỡi</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/02_milf_bed.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/02_milf_bed.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -454,13 +466,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="4" data-catalog-prompt-number="13" data-category="hentai" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vmtfzx6bea4dvp6yemjxr">
   <button class="poster" type="button" data-src="videos/sexy/04_asian_masturbate.mp4" data-title="Hentai – tóc đen, missionary" aria-label="Play Hentai – tóc đen, missionary">
-    <video class="card-preview" data-src="videos/sexy/04_asian_masturbate.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/04_asian_masturbate.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Hentai – tóc đen, missionary</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/04_asian_masturbate.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/04_asian_masturbate.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -484,13 +497,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="8" data-catalog-prompt-number="9" data-category="hentai" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vq8bwxnmty95hews6exdc">
   <button class="poster" type="button" data-src="videos/sexy/08_asian_sofa_missionary.mp4" data-title="Hentai – tóc hồng, ahegao" aria-label="Play Hentai – tóc hồng, ahegao">
-    <video class="card-preview" data-src="videos/sexy/08_asian_sofa_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/08_asian_sofa_missionary.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Hentai – tóc hồng, ahegao</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/08_asian_sofa_missionary.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/08_asian_sofa_missionary.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -514,13 +528,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="11" data-catalog-prompt-number="11" data-category="hentai" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vshjvghja7q9ya7yfdq9m">
   <button class="poster" type="button" data-src="videos/sexy/11_hentai_purple_missionary.mp4" data-title="Hentai – tóc tím, missionary" aria-label="Play Hentai – tóc tím, missionary">
-    <video class="card-preview" data-src="videos/sexy/11_hentai_purple_missionary.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/11_hentai_purple_missionary.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Hentai – tóc tím, missionary</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/11_hentai_purple_missionary.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/11_hentai_purple_missionary.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -557,13 +572,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="16" data-catalog-prompt-number="16" data-category="lesbian" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vxp5ef412cs4q5xe1vss4">
   <button class="poster" type="button" data-src="videos/sexy/16_lesbian_bed.mp4" data-title="Lesbian – trên giường" aria-label="Play Lesbian – trên giường">
-    <video class="card-preview" data-src="videos/sexy/16_lesbian_bed.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/16_lesbian_bed.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Lesbian – trên giường</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/16_lesbian_bed.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/16_lesbian_bed.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -600,13 +616,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="6" data-catalog-prompt-number="3" data-category="blonde" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vmwbjntqh0j1p7y8737ng">
   <button class="poster" type="button" data-src="videos/sexy/06_asian_chair_ride.mp4" data-title="Quý cô – doggystyle" aria-label="Play Quý cô – doggystyle">
-    <video class="card-preview" data-src="videos/sexy/06_asian_chair_ride.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/06_asian_chair_ride.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Quý cô – doggystyle</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/06_asian_chair_ride.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/06_asian_chair_ride.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -630,13 +647,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="blonde">
   <button class="poster" type="button" data-src="videos/sexy/blonde1.mp4" data-title="Blonde Floral Undress" aria-label="Play Blonde Floral Undress">
-    <video class="card-preview" data-src="videos/sexy/blonde1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/blonde1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Blonde Floral Undress</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/blonde1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/blonde1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -659,13 +677,14 @@ Camera and visual style: One continuous slow push-in and gentle orbit; soft bedr
 
 <article class="clip-card" data-category="blonde">
   <button class="poster" type="button" data-src="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" data-title="Sexy Clip 01" aria-label="Play Sexy Clip 01">
-    <video class="card-preview" data-src="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/070064ddf5af47d4d0aa913259b5d070.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 01</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/070064ddf5af47d4d0aa913259b5d070.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/070064ddf5af47d4d0aa913259b5d070.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -688,13 +707,14 @@ Camera and visual style: One continuous controlled orbit and rack focus; soft wa
 
 <article class="clip-card" data-category="blonde">
   <button class="poster" type="button" data-src="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" data-title="Sexy Clip 03" aria-label="Play Sexy Clip 03">
-    <video class="card-preview" data-src="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 03</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/468c4f3825ac5c1d2accc1bda70ab5f1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -717,13 +737,14 @@ Camera and visual style: One continuous controlled orbit and rack focus; warm go
 
 <article class="clip-card" data-category="blonde">
   <button class="poster" type="button" data-src="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" data-title="Sexy Clip 04" aria-label="Play Sexy Clip 04">
-    <video class="card-preview" data-src="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Sexy Clip 04</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/7b212362b182f1fc9d97fb8d95fc72f7.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -759,13 +780,14 @@ Camera and visual style: One continuous controlled orbit and rack focus; soft mo
 
 <article class="clip-card" data-category="brunette">
   <button class="poster" type="button" data-src="videos/sexy/latina1.mp4" data-title="Office Desk Oral" aria-label="Play Office Desk Oral">
-    <video class="card-preview" data-src="videos/sexy/latina1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/latina1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Office Desk Oral</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/latina1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/latina1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -788,13 +810,14 @@ Camera and visual style: One continuous controlled shot with slight push-in; bri
 
 <article class="clip-card" data-category="brunette" data-prompt-status="available" data-owner-prompt="2" data-batch="2026-12-11" data-task-id="65012f0470c64404b">
   <button class="poster" type="button" data-src="videos/sexy/seedance-1.5-pro-spicy-vwwnvg-1.mp4" data-title="Seedance 1.5 Pro Spicy · vwwnvg" aria-label="Play Seedance 1.5 Pro Spicy · vwwnvg">
-    <video class="card-preview" data-src="videos/sexy/seedance-1.5-pro-spicy-vwwnvg-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/seedance-1.5-pro-spicy-vwwnvg-1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Seedance 1.5 Pro Spicy · vwwnvg</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/seedance-1.5-pro-spicy-vwwnvg-1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/seedance-1.5-pro-spicy-vwwnvg-1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -824,13 +847,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="brunette" data-prompt-status="available" data-owner-prompt="1" data-batch="2026-12-11" data-task-id="c6b17a166a294e8b8">
   <button class="poster" type="button" data-src="videos/sexy/seedance-1.5-pro-spicy-1nm4q8-1.mp4" data-title="Seedance 1.5 Pro Spicy · 1nm4q8" aria-label="Play Seedance 1.5 Pro Spicy · 1nm4q8">
-    <video class="card-preview" data-src="videos/sexy/seedance-1.5-pro-spicy-1nm4q8-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/seedance-1.5-pro-spicy-1nm4q8-1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Seedance 1.5 Pro Spicy · 1nm4q8</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/seedance-1.5-pro-spicy-1nm4q8-1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/seedance-1.5-pro-spicy-1nm4q8-1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -860,13 +884,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="brunette" data-prompt-status="available" data-owner-prompt="3" data-batch="2026-12-11" data-task-id="1126b869ab3340f59">
   <button class="poster" type="button" data-src="videos/sexy/hunyuan-video-1.5-a3b14w-1.mp4" data-title="Hunyuan Video 1.5 · a3b14w" aria-label="Play Hunyuan Video 1.5 · a3b14w">
-    <video class="card-preview" data-src="videos/sexy/hunyuan-video-1.5-a3b14w-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/hunyuan-video-1.5-a3b14w-1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Hunyuan Video 1.5 · a3b14w</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/hunyuan-video-1.5-a3b14w-1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/hunyuan-video-1.5-a3b14w-1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -896,13 +921,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-category="brunette">
   <button class="poster" type="button" data-src="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" data-title="Red Lingerie Couch" aria-label="Play Red Lingerie Couch">
-    <video class="card-preview" data-src="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Red Lingerie Couch</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/seedance-1.5-pro-spicy-h53ms4-1.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt</summary>
@@ -938,13 +964,14 @@ Camera and visual style: One continuous gentle push-in; warm indoor lighting, hi
 
 <article class="clip-card" data-source-image-number="10" data-catalog-prompt-number="27" data-category="creampie" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vsgntt8c6sayn1g7nvmd8">
   <button class="poster" type="button" data-src="videos/sexy/10_hentai_twintails.mp4" data-title="Creampie – loungewear" aria-label="Play Creampie – loungewear">
-    <video class="card-preview" data-src="videos/sexy/10_hentai_twintails.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/10_hentai_twintails.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Creampie – loungewear</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/10_hentai_twintails.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/10_hentai_twintails.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -968,13 +995,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="17" data-catalog-prompt-number="24" data-category="creampie" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vxpy5k5h2zgvghhf1hxwc">
   <button class="poster" type="button" data-src="videos/sexy/17_lesbian_standing_oral.mp4" data-title="Creampie – missionary" aria-label="Play Creampie – missionary">
-    <video class="card-preview" data-src="videos/sexy/17_lesbian_standing_oral.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/17_lesbian_standing_oral.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Creampie – missionary</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/17_lesbian_standing_oral.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/17_lesbian_standing_oral.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -998,13 +1026,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="18" data-catalog-prompt-number="25" data-category="creampie" data-prompt-status="scene-match" data-batch="2026-12-11" data-task-id="job_06h66vxqkn6g4rdvn106bgx6tw">
   <button class="poster" type="button" data-src="videos/sexy/18_lesbian_scissoring.mp4" data-title="Creampie – nằm nghiêng" aria-label="Play Creampie – nằm nghiêng">
-    <video class="card-preview" data-src="videos/sexy/18_lesbian_scissoring.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/18_lesbian_scissoring.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Creampie – nằm nghiêng</span>
   </button>
   <div class="card-actions">
     <button class="copy-prompt copy-prompt-direct" type="button">Copy prompt</button>
     <a class="download-card" href="videos/sexy/18_lesbian_scissoring.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/18_lesbian_scissoring.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Xem prompt đối chiếu</summary>
@@ -1031,7 +1060,7 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
   <section class="shelf" id="category-unclassified" aria-labelledby="heading-unclassified">
     <div class="shelf-head">
-      <div class="shelf-heading"><h2 id="heading-unclassified">Chưa phân loại</h2><span class="shelf-count">2 videos</span></div>
+      <div class="shelf-heading"><h2 id="heading-unclassified">Chưa phân loại</h2><span class="shelf-count">6 videos</span></div>
       <div class="shelf-controls">
         <button class="scroll-arrow prev" type="button" aria-label="Cuộn Chưa phân loại sang trái" aria-controls="rail-unclassified">←</button>
         <button class="scroll-arrow next" type="button" aria-label="Cuộn Chưa phân loại sang phải" aria-controls="rail-unclassified">→</button>
@@ -1041,13 +1070,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="14" data-category="unclassified" data-prompt-status="needs-review" data-batch="2026-12-11" data-task-id="job_06h66vvr3wn0jrprvfbnf9k0xc">
   <button class="poster" type="button" data-src="videos/sexy/14_lesbian_sofa.mp4" data-title="Batch 14 · Cần xác nhận prompt" aria-label="Play Batch 14 · Cần xác nhận prompt">
-    <video class="card-preview" data-src="videos/sexy/14_lesbian_sofa.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/14_lesbian_sofa.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Batch 14 · Cần xác nhận prompt</span>
   </button>
   <div class="card-actions">
     <button class="view-prompt" type="button">Thông tin</button>
     <a class="download-card" href="videos/sexy/14_lesbian_sofa.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/14_lesbian_sofa.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Prompt cần xác nhận</summary>
@@ -1063,13 +1093,14 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
 
 <article class="clip-card" data-source-image-number="15" data-category="unclassified" data-prompt-status="needs-review" data-batch="2026-12-11" data-task-id="job_06h66vvrx9mgr906qvfbxnm6bg">
   <button class="poster" type="button" data-src="videos/sexy/15_lesbian_oral.mp4" data-title="Batch 15 · Cần xác nhận prompt" aria-label="Play Batch 15 · Cần xác nhận prompt">
-    <video class="card-preview" data-src="videos/sexy/15_lesbian_oral.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <img class="card-preview" src="videos/sexy/15_lesbian_oral.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
     <span class="poster-shade"></span><span class="media-badge">18+</span>
     <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Batch 15 · Cần xác nhận prompt</span>
   </button>
   <div class="card-actions">
     <button class="view-prompt" type="button">Thông tin</button>
     <a class="download-card" href="videos/sexy/15_lesbian_oral.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/15_lesbian_oral.webp" download>↓ Download WebP</a>
   </div>
   <details class="prompt-details" open>
     <summary>Prompt cần xác nhận</summary>
@@ -1083,6 +1114,66 @@ Keep movement natural and readable. One continuous shot, no cuts, no extra limbs
   </details>
 </article>
 
+<article class="clip-card" data-category="unclassified" data-prompt-status="unconfirmed">
+  <button class="poster" type="button" data-src="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.mp4" data-title="Clip bổ sung 01" aria-label="Play Clip bổ sung 01">
+    <img class="card-preview" src="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+    <span class="poster-shade"></span><span class="media-badge">WEBP</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Clip bổ sung 01</span>
+  </button>
+  <div class="card-actions">
+    <a class="download-card" href="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/45fceb0fac3423b232bdea6e7eb165aa.webp" download>↓ Download WebP</a>
+  </div>
+  <details class="prompt-details" open>
+    <summary>Prompt</summary>
+    <div class="prompt-body"><code class="prompt-file">45fceb0fac3423b232bdea6e7eb165aa.mp4</code><p class="prompt-missing">Chưa có prompt được xác nhận cho clip này.</p></div>
+  </details>
+</article>
+<article class="clip-card" data-category="unclassified" data-prompt-status="unconfirmed">
+  <button class="poster" type="button" data-src="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.mp4" data-title="Clip bổ sung 02" aria-label="Play Clip bổ sung 02">
+    <img class="card-preview" src="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+    <span class="poster-shade"></span><span class="media-badge">WEBP</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Clip bổ sung 02</span>
+  </button>
+  <div class="card-actions">
+    <a class="download-card" href="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/8a25c98ae70fbd02e87720b641665c3f.webp" download>↓ Download WebP</a>
+  </div>
+  <details class="prompt-details" open>
+    <summary>Prompt</summary>
+    <div class="prompt-body"><code class="prompt-file">8a25c98ae70fbd02e87720b641665c3f.mp4</code><p class="prompt-missing">Chưa có prompt được xác nhận cho clip này.</p></div>
+  </details>
+</article>
+<article class="clip-card" data-category="unclassified" data-prompt-status="unconfirmed">
+  <button class="poster" type="button" data-src="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.mp4" data-title="Clip bổ sung 03" aria-label="Play Clip bổ sung 03">
+    <img class="card-preview" src="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+    <span class="poster-shade"></span><span class="media-badge">WEBP</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Clip bổ sung 03</span>
+  </button>
+  <div class="card-actions">
+    <a class="download-card" href="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/907d1f3e4f4fba51fb7e52747bfdf33a.webp" download>↓ Download WebP</a>
+  </div>
+  <details class="prompt-details" open>
+    <summary>Prompt</summary>
+    <div class="prompt-body"><code class="prompt-file">907d1f3e4f4fba51fb7e52747bfdf33a.mp4</code><p class="prompt-missing">Chưa có prompt được xác nhận cho clip này.</p></div>
+  </details>
+</article>
+<article class="clip-card" data-category="unclassified" data-prompt-status="unconfirmed">
+  <button class="poster" type="button" data-src="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.mp4" data-title="Clip bổ sung 04" aria-label="Play Clip bổ sung 04">
+    <img class="card-preview" src="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.webp" alt="" loading="lazy" decoding="async" aria-hidden="true">
+    <span class="poster-shade"></span><span class="media-badge">WEBP</span>
+    <span class="play-icon" aria-hidden="true">▶</span><span class="poster-title">Clip bổ sung 04</span>
+  </button>
+  <div class="card-actions">
+    <a class="download-card" href="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.mp4" download>↓ Download MP4</a>
+    <a class="download-card download-webp" href="videos/sexy/c786617e2a3fdfbb8be6c6fc7e86cee4.webp" download>↓ Download WebP</a>
+  </div>
+  <details class="prompt-details" open>
+    <summary>Prompt</summary>
+    <div class="prompt-body"><code class="prompt-file">c786617e2a3fdfbb8be6c6fc7e86cee4.mp4</code><p class="prompt-missing">Chưa có prompt được xác nhận cho clip này.</p></div>
+  </details>
+</article>
     </div>
   </section>
 </main>
@@ -1118,17 +1209,6 @@ window.addEventListener('resize',()=>updateShelfArrows.forEach(update=>update())
 const modal=document.getElementById('video-modal');
 const player=document.getElementById('modal-video');
 const downloadVideo=document.getElementById('download-video');
-const previews=[...document.querySelectorAll('.card-preview')];
-if('IntersectionObserver' in window){
-  const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
-    target.dataset.visible=isIntersecting?'1':'0';
-    if(isIntersecting){
-      if(!target.src)target.src=target.dataset.src;
-      if(!modal.open)target.play().catch(()=>{});
-    }else target.pause();
-  }),{threshold:.2});
-  previews.forEach(preview=>observer.observe(preview));
-}else previews.forEach(preview=>{preview.src=preview.dataset.src;preview.play().catch(()=>{})});
 const promptPanel=document.getElementById('modal-prompt');
 const videoPanel=document.getElementById('modal-video-panel');
 const viewButtons=[...modal.querySelectorAll('[data-view]')];
@@ -1144,7 +1224,6 @@ function selectModalView(view){
 viewButtons.forEach(button=>button.addEventListener('click',()=>selectModalView(button.dataset.view)));
 function openClip(card,view){
   const button=card.querySelector('.poster');
-  previews.forEach(preview=>preview.pause());
   document.getElementById('modal-title').textContent=button.dataset.title;
   const promptDetails=card.querySelector('.prompt-details').cloneNode(true);
   promptDetails.open=true;
@@ -1163,7 +1242,6 @@ modal.querySelector('.modal-close').addEventListener('click',()=>modal.close());
 modal.addEventListener('click',event=>{if(event.target===modal)modal.close()});
 modal.addEventListener('close',()=>{
   player.pause();player.removeAttribute('src');player.load();
-  previews.filter(preview=>preview.dataset.visible==='1').forEach(preview=>preview.play().catch(()=>{}));
 });
 
 async function copyPrompt(text){
