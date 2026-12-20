@@ -1,5 +1,13 @@
 # Video Gallery
 
+Two tabs share one layout: **Sexy 18+** (`index.html`) and **Themes** (`themes.html`).
+
+## Themes tab
+
+`themes.html` shows the 48 theme reference clips in `videos-clean/` (10 themes, Higgsfield Community sources), with the same cards, carousels, modal, Copy prompt button and MP4/WebP downloads as the main gallery. Prompts, models and modes come from [videos-clean/PROMPTS.md](videos-clean/PROMPTS.md); each card also links its first frame (`_frames/<name>_first.jpg`) for image-to-video. The animated WebP previews were re-encoded at the MP4's own size and frame rate (lossy q85); the earlier set was downscaled to 360 px wide at 15 fps.
+
+## Sexy 18+ tab
+
 A static, adults-only gallery of 34 clips. Open `index.html` or deploy this folder as a static site. Every card displays an animated WebP preview and supports WebP and original MP4 downloads. Clicking the preview opens the original MP4 player. Animated WebP previews load lazily and keep the source dimensions and frame rate. Saved prompts are expanded by default under each card. The prominent Copy prompt button copies the full prompt directly without opening the modal. The modal switches between Video and Prompt views, with copying also available in the prompt view.
 
 Thirty clips have saved prompt text: twelve original prompt mappings, sixteen matches by opening scene from the owner-supplied batch catalog, and two mappings explicitly confirmed by the owner (clips 14 and 15). A scene match does not establish which exact prompt was used for the historical generation request.
