@@ -10,11 +10,13 @@ Source: Higgsfield Community. Every clip is AI-generated, vertical 9:16, 5–10 
 4. **Black pistol on a nightstand in moonlight; a tattooed hand picks it up** (5.1s) – [mafia_b5e064d9](1_Mafia-Boss/mafia_b5e064d9.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=b5e064d9-58af-4c45-b2e9-16db22b649ab)
 5. **Boss in a burgundy suit and aviators stands under a red ceiling lamp; slow dolly zoom** (5.4s) – [mafia_bba11093](1_Mafia-Boss/mafia_bba11093.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=bba11093-4055-4ee3-9c35-af23e83433e7)
 
-## Anime / 2D Cartoon (3 clips)
+## Anime / 2D Cartoon (5 clips)
 
 1. **Cartoon trader types fast, slams Enter and throws his fist up in celebration** (8.1s) – [anime_587ee1e7](2_Anime/anime_587ee1e7.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=587ee1e7-461b-48c0-a054-e34e252c5311)
 2. **Anime cyberpunk courier girl walks toward camera on a rainy neon street** (5.0s) – [anime_6e90acd5](2_Anime/anime_6e90acd5.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=6e90acd5-c54d-4b8b-9bb8-c92afbc9e9c2)
 3. **Cartoon office worker's smile fades into worry as the camera pushes in** (8.1s) – [anime_b108e2aa](2_Anime/anime_b108e2aa.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=b108e2aa-6233-49a0-b205-84be823c34ea)
+4. **Elf-eared idol in a glowing blue cloak summons spiralling digital waves, then locks eyes with the camera** (5.0s) – [anime_36607627](2_Anime/anime_36607627.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=36607627-277a-4e3f-a2ef-fa3844e1940c)
+5. **Red-eyed samurai stands before a ruined pagoda as the sky shifts from blue day to crimson dusk** (10.1s) – [anime_ef1da536](2_Anime/anime_ef1da536.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=ef1da536-3bdd-4fa5-b0a6-b1a51c4e5d52)
 
 ## Cyberpunk / Robots (5 clips)
 
@@ -27,7 +29,7 @@ Source: Higgsfield Community. Every clip is AI-generated, vertical 9:16, 5–10 
 ## Superhero / Flight (5 clips)
 
 1. **Crimson-caped hero with a glowing star crouches and launches into the sky** (6.0s) – [super_016c928e](4_Superhero-Flight/super_016c928e.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=016c928e-3de3-4526-8f9c-7c5226d4bae7)
-2. **Selfie of a man in an orange t-shirt turns into him flying through a blue sky** (5.4s) – [super_1469981e](4_Superhero-Flight/super_1469981e.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=1469981e-335e-4728-b412-ed6acf08fca1)
+2. **Man in a red jumpsuit hangs in the sky, eyes glowing, then dissolves into dust among lightning** (5.4s) – [super_3e49ab42](4_Superhero-Flight/super_3e49ab42.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=3e49ab42-38e3-4725-b9d1-3e44e0315c9e)
 3. **Young man floats weightlessly over a sea of pink sunset clouds, drifting toward camera** (5.1s) – [super_2be6587a](4_Superhero-Flight/super_2be6587a.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=2be6587a-6fe2-40c6-a2cf-e6ba4ac10932)
 4. **Young man falls backward through the sky above pink clouds, growing closer to camera** (5.1s) – [super_7afcab36](4_Superhero-Flight/super_7afcab36.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=7afcab36-e8b4-473c-9e3f-e240688c1c69)
 5. **Man in a dark jacket falls from a fiery sunset sky toward a city** (5.1s) – [super_c8031ded](4_Superhero-Flight/super_c8031ded.mp4) – [Higgsfield](https://higgsfield.ai/community/generations?shot=c8031ded-7abf-426d-8e1e-a78ab3e5ff74)

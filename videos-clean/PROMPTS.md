@@ -147,6 +147,39 @@ Opening frame: Vertical 9:16, flat-vector 2D cartoon. This person, drawn as a yo
 Camera and visual style: One slow continuous push-in from a medium shot to a tight face close-up. Clean flat vector shapes, warm beige skin, soft orange rim light, dark navy background, minimal shading, empty lower third for captions. Sound, if supported: a soft office hum, a nervous gulp, a low tense original piano note. Keep the character design consistent. One continuous shot, with no cuts, face changes, photorealism, unintended text, or watermarks.
 ```
 
+### 4. Elf-eared idol in a glowing blue cloak summons spiralling digital waves, then locks eyes with the camera
+- File: `2_Anime/anime_36607627.mp4` · 5.0s · first frame: `2_Anime/_frames/anime_36607627_first.jpg`
+- Original: Kling 2.5 Turbo · [View on Higgsfield](https://higgsfield.ai/community/generations?shot=36607627-277a-4e3f-a2ef-fa3844e1940c)
+- Mode: **I2V** – Image-to-video: use the first frame (_frames/<name>_first.jpg) as the start image together with the prompt for the closest match.
+- Settings: 9:16, 5 s, one continuous shot
+
+```
+Opening frame: Vertical 9:16, high-detail anime illustration with cinematic lighting. This person, drawn as a futuristic idol girl with long wavy platinum-blonde hair, pointed elf ears, glowing cyan eyes and chunky headphones with cyan lights, wears a shiny oversized ice-blue hooded cloak over a black outfit studded with dark beads. She is seen from a low side angle, eyes half closed, one palm raised; a spiralling ring of cyan-and-white digital water waves curls around her in a dark sci-fi hall full of glowing orbs.
+
+0.0–1.5 seconds: She sweeps her raised palm in an arc; the digital waves surge and spiral around her, sparkling particles flying, her hair lifting like strands of circuitry.
+1.5–3.0 seconds: She makes a graceful twirl, turning her back to the camera; the cloak flares out, cyan light rippling through the fabric with strong rim glow on the edges.
+3.0–5.0 seconds: She completes the turn as the camera tracks in to a close-up; she lowers her hand and locks her glowing eyes on the viewer with a calm, piercing gaze, cheeks slightly flushed. Hold this close-up clearly for the last 0.3 seconds.
+
+Camera and visual style: One smooth tracking move that circles slightly and ends in a chest-up close-up. Cyan and electric-blue palette with soft pink highlights, volumetric god rays, bloom, sparkling particles, glossy cel-shaded anime rendering. Sound, if supported: shimmering synth swells, rushing digital water, a soft chime as she looks at the camera. Keep the character design, headphones and cloak consistent. One continuous shot, with no cuts, face changes, extra limbs, unintended text, or watermarks.
+```
+
+### 5. Red-eyed samurai stands before a ruined pagoda as the sky shifts from blue day to crimson dusk
+- File: `2_Anime/anime_ef1da536.mp4` · 10.1s · first frame: `2_Anime/_frames/anime_ef1da536_first.jpg`
+- Original: Kling 2.1, Seamless Transition preset (start and end frame) · [View on Higgsfield](https://higgsfield.ai/community/generations?shot=ef1da536-3bdd-4fa5-b0a6-b1a51c4e5d52)
+- Mode: **I2V** – Image-to-video: use the first frame (_frames/<name>_first.jpg) as the start image together with the prompt for the closest match.
+- Settings: 9:16, 10 s, one continuous shot
+
+```
+Opening frame: Vertical 9:16, gritty hand-drawn anime style with heavy black shadows. A lone samurai with wild black hair and glowing red eyes, his face lost in shadow, stands full-body in a low-angle shot amid broken stone rubble. He wears a pale grey kimono top, dark hakama and a bright red sash, a long katana held low in his right hand. Behind him rises a ruined multi-tiered pagoda under a pale teal sky with streaky white clouds; smoke and dust drift at his feet.
+
+0.0–3.0 seconds: The camera pushes forward slowly from the low angle; wind moves his tattered sleeves and the red sash, dust and small debris drift past, foreground rubble sliding by faster than the pagoda (parallax).
+3.0–6.0 seconds: The camera arcs slightly to his side; he turns his body a little, the katana catching a cold glint, smoke curling across the ground.
+6.0–8.5 seconds: A seamless atmospheric transition: the ruins fade away into an open grassy field, the sky deepens to dusk blue and the clouds bloom into glowing pink-crimson.
+8.5–10.0 seconds: The camera pulls slightly back to show him standing in profile in the field under the vast red-lit clouds, ash drifting. Hold this final image clearly for the last 0.3 seconds.
+
+Camera and visual style: 35 mm lens look, slow push-in then gentle arc and pull-back, subtle camera shake, parallax depth layers. Bold ink outlines, flat cel colours, desaturated teal palette turning crimson and pink, drifting ash and smoke. Sound, if supported: howling wind, crunching gravel, a low taiko drum and a rising original shakuhachi line. Keep the samurai's silhouette, sash and sword consistent. One continuous shot with a smooth morph, no hard cuts, extra limbs, unintended text, or watermarks.
+```
+
 ## Cyberpunk / Robots
 
 ### 1. Armored robot with neon headphones holds frosted plants in a snowy night forest
@@ -253,21 +286,21 @@ Opening frame: Vertical 9:16. This person, a middle-aged man with a dark moustac
 Camera and visual style: Ground-level handheld documentary camera, 28 mm, slightly imperfect framing, a quick tilt-up to follow the launch. Desaturated soft natural light, grounded realism, film grain. Sound, if supported: wind, a deep whoosh and ground thump at take-off, flapping cape, distant shouts. Keep this person's identity and costume consistent. One continuous shot, with no cuts, teleporting, jetpacks, face changes, extra limbs, unintended text, or watermarks.
 ```
 
-### 2. Selfie of a man in an orange t-shirt turns into him flying through a blue sky
-- File: `4_Superhero-Flight/super_1469981e.mp4` · 5.4s · first frame: `4_Superhero-Flight/_frames/super_1469981e_first.jpg`
-- Original: Higgsfield Lite, Flying preset (image-to-video from a selfie) · [View on Higgsfield](https://higgsfield.ai/community/generations?shot=1469981e-335e-4728-b412-ed6acf08fca1)
+### 2. Man in a red jumpsuit hangs in the sky, eyes glowing, then dissolves into dust among lightning
+- File: `4_Superhero-Flight/super_3e49ab42.mp4` · 5.4s · first frame: `4_Superhero-Flight/_frames/super_3e49ab42_first.jpg`
+- Original: Higgsfield Standard (image-to-video) · [View on Higgsfield](https://higgsfield.ai/community/generations?shot=3e49ab42-38e3-4725-b9d1-3e44e0315c9e)
 - Mode: **I2V** – Image-to-video: use the first frame (_frames/<name>_first.jpg) as the start image together with the prompt for the closest match.
-- Settings: 9:16, 5 s, one continuous shot
+- Settings: 3:4 vertical (crop to 9:16 if needed), 5 s, one continuous shot
 
 ```
-Opening frame: Vertical 9:16, selfie framing. This person, a smiling middle-aged man with glasses and short grey hair, wearing a bright orange graphic t-shirt, holds the camera at arm's length indoors in a white hallway, one fist raised near the lens.
+Opening frame: Vertical portrait. This person, a slim young man with short dark hair, a trimmed beard and small dark sunglasses, wearing a loose red boiler-suit jumpsuit and grey sneakers, hangs in mid-air against a clean pale-blue sky gradient, arms spread wide, one knee raised as if frozen mid-leap.
 
-0.0–1.0 seconds: This person grins at the camera and raises both fists like a superhero about to take off.
-1.0–2.0 seconds: The room dissolves behind him into a bright blue sky with fluffy white clouds as he leans forward.
-2.0–3.5 seconds: He flies straight toward the viewer, body horizontal, both fists extended forward, blue jeans visible behind, hair and shirt rippling in the wind.
-3.5–5.4 seconds: He keeps flying among the clouds with a big confident smile, slight up-and-down bobbing. Hold the flying pose clearly for the last 0.3 seconds.
+0.0–1.2 seconds: This person floats still in the air, calm and confident; the jumpsuit fabric flutters slightly.
+1.2–2.5 seconds: His eyes ignite with an intense electric-blue glow behind the glasses; thin white-blue lightning arcs crack across the sky around him and flicker over his body.
+2.5–4.0 seconds: His body begins to break apart from the legs and arms upward, red fabric and skin turning into a cascade of fine brown-red dust particles that drift sideways in the wind while lightning keeps flashing.
+4.0–5.4 seconds: Most of his form is now a swirling cloud of particles; only his glowing eyes and the outline of his head and shoulders remain inside the dust. Hold this image clearly for the last 0.3 seconds.
 
-Camera and visual style: Frontal, slight pull-back to keep him centred while he flies toward the lens. Bright saturated daylight, vivid blue sky, white clouds, fun energetic mood. Sound, if supported: a whoosh, rushing wind, a playful heroic original fanfare. Use a selfie or photo of the user as the start frame. Keep this person's identity and the t-shirt consistent. One continuous shot, with no cuts, face changes, extra limbs, unintended text, or watermarks.
+Camera and visual style: Locked-off frontal medium-wide shot with a very slow push-in, subject centred. Photoreal editorial look, soft even daylight, cool blue backdrop, crisp lightning highlights, detailed particle simulation. Sound, if supported: a rising electric hum, sharp thunder cracks, a granular sandy dissolve, low cinematic boom. Keep this person's identity and outfit consistent until he dissolves. One continuous shot, with no cuts, face changes, extra limbs, unintended text, or watermarks.
 ```
 
 ### 3. Young man floats weightlessly over a sea of pink sunset clouds, drifting toward camera

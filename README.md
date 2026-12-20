@@ -4,7 +4,7 @@ Two tabs share one layout: **Sexy 18+** (`index.html`) and **Themes** (`themes.h
 
 ## Themes tab
 
-`themes.html` shows the 48 theme reference clips in `videos-clean/` (10 themes, Higgsfield Community sources), with the same cards, carousels, modal, Copy prompt button and MP4/WebP downloads as the main gallery. Prompts, models and modes come from [videos-clean/PROMPTS.md](videos-clean/PROMPTS.md); each card also links its first frame (`_frames/<name>_first.jpg`) for image-to-video. The animated WebP previews were re-encoded at the MP4's own size and frame rate (lossy q85); the earlier set was downscaled to 360 px wide at 15 fps.
+`themes.html` shows the 50 theme reference clips in `videos-clean/` (10 themes, Higgsfield Community sources), with the same cards, carousels, modal, Copy prompt button and MP4/WebP downloads as the main gallery. Prompts, models and modes come from [videos-clean/PROMPTS.md](videos-clean/PROMPTS.md); each card also links its first frame (`_frames/<name>_first.jpg`) for image-to-video. The animated WebP previews were re-encoded at the MP4's own size and frame rate (lossy q85); the earlier set was downscaled to 360 px wide at 15 fps.
 
 ## Sexy 18+ tab
 
